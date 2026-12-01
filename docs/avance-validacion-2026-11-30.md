@@ -104,3 +104,14 @@ La copia local del servidor y sus datos no estuvieron disponibles desde esta ses
 6. Si se decide versionar los archivos privados, utilizar un repositorio con acceso restringido o una solución privada autorizada. No publicar las credenciales ni los volcados en este repositorio público.
 
 Este punto de control registró el estado documental y técnico recuperado; no modificó los resultados de pruebas, el código de la aplicación ni el contenido de las bases.
+
+
+## Actualización de cierre del respaldo técnico
+
+- Se sincronizaron con la rama main los cambios del frontend para acceso desde la red local (203afce), la configuración CORS del backend (29c4628) y los archivos de dependencias npm (38bdca7). Se verificó en GitHub la presencia de los tres commits y del punto de control documental.
+- Se comprobó que PostgreSQL 16 estaba en ejecución y saludable y que coexistían las bases original y de pruebas.
+- Se generaron dos volcados en formato personalizado de PostgreSQL, fuera del repositorio público: base original (33 KB) y base de pruebas (35 KB). Se configuraron permisos privados de archivo.
+- Se informó la finalización de la comprobación de lectura de ambos archivos con pg_restore sin conexión a una base de datos. No se realizó una restauración integral sobre una instancia nueva ni se subieron los volcados al repositorio público.
+- Las copias .bak y un lockfile raíz sin seguimiento se conservaron localmente y no se incorporaron al historial público. Los documentos académicos y comerciales originales se mantuvieron por separado.
+
+El punto de control se mantuvo como respaldo documental del estado de validación, con sus resultados y pendientes originales, sin afirmar que las incidencias hubieran sido corregidas.
