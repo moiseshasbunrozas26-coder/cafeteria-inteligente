@@ -30,7 +30,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
 
     try {
       const response = await fetch(
-        'http://localhost:3000/auth/login',
+        'http://' + window.location.hostname + ':3000/auth/login',
         {
           method: 'POST',
           headers: {
